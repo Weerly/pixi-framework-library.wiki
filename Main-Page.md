@@ -1,5 +1,3 @@
-## Home
-
 Welcome to the **Pixi-Framework** GitHub Wiki! This framework is designed to simplify multi-scene game development in PixiJS by providing an easy-to-use wrapper.
 
 ### Pages:
