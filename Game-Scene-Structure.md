@@ -72,3 +72,14 @@ The `@Scene` decorator configures each scene and determines how the game loop be
       | `setupTicker` implemented           | Overrides all other game loop logic.                         |
       | `stateFunction` and `gameLoopFunction` defined | Executes the custom logic defined in these functions.        |
       | Default case                        | Uses `state: (delta) => void` and `gameLoop(delta: Ticker)` if defined. |
+
+---
+
+## Game Loop Priority (Summary)
+
+| **Condition**                       | **Executed Behavior**                                          |
+|-------------------------------------|----------------------------------------------------------------|
+| `setupTicker` implemented           | Only `setupTicker` logic is executed.                         |
+| `stateFunction` and `gameLoopFunction` defined | Custom methods from the decorator are executed.              |
+| Default (`SceneLoopHandler`) behavior | Default `state` + `gameLoop` methods are executed.            |
+
